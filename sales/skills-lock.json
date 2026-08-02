@@ -1,0 +1,167 @@
+{
+  "version": 1,
+  "skills": {
+    "100m-leads": {
+      "source": "getagentseal/founder-playbook",
+      "sourceType": "github",
+      "skillPath": "100m-leads/SKILL.md",
+      "computedHash": "ee43a889721e673e89065ee8e4858ed183ad9fd43af155e2e3def766fae69bc6"
+    },
+    "100m-offers": {
+      "source": "getagentseal/founder-playbook",
+      "sourceType": "github",
+      "skillPath": "100m-offers/SKILL.md",
+      "computedHash": "9bc5bc610bb718fe9b414daa83e12af0393b9b2c40bef0e36273277f2fb9d862"
+    },
+    "blue-ocean-strategy": {
+      "source": "getagentseal/founder-playbook",
+      "sourceType": "github",
+      "skillPath": "blue-ocean-strategy/SKILL.md",
+      "computedHash": "d8c4e8cf5f1e63e5bad94c4799db1e110fb68a8619f6a435c56e5fd5d63313fa"
+    },
+    "cold-email": {
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github",
+      "skillPath": "skills/cold-email/SKILL.md",
+      "computedHash": "be0b73511a6244b8b8aa9126225844cfe9e492f4c1ee6bffc57344ce5ee2a6e8"
+    },
+    "copy-editing": {
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github",
+      "skillPath": "skills/copy-editing/SKILL.md",
+      "computedHash": "ba4e44a8470b3ae2add3e0ffa74c85d8b0357db4ca2cf8cfa7b4abc9d94fc602"
+    },
+    "copywriting": {
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github",
+      "skillPath": "skills/copywriting/SKILL.md",
+      "computedHash": "c8d63b1f77be04fd54981720de65697988810bd28331097dbe0aaf3e166d638a"
+    },
+    "crossing-the-chasm": {
+      "source": "getagentseal/founder-playbook",
+      "sourceType": "github",
+      "skillPath": "crossing-the-chasm/SKILL.md",
+      "computedHash": "b30a89342c7a823e0becd34ecb4880ad43d0a6749ea4d1deb855133b8dcb2571"
+    },
+    "customer-research": {
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github",
+      "skillPath": "skills/customer-research/SKILL.md",
+      "computedHash": "a432ee6d37151c4b5b89045e8611f755d657e1339d9d67d928d73875ccd03a01"
+    },
+    "diagnose": {
+      "source": "getagentseal/founder-playbook",
+      "sourceType": "github",
+      "skillPath": "diagnose/SKILL.md",
+      "computedHash": "c5c1cfb42c09d7d5d391c63208f3ce340b77bf7358295257dab82a71e255f934"
+    },
+    "emails": {
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github",
+      "skillPath": "skills/emails/SKILL.md",
+      "computedHash": "261d986c2a1f1f5f823f8c889e16db723edb8a9d0fa5ede8412f981594715c49"
+    },
+    "find-skills": {
+      "source": "vercel-labs/skills",
+      "sourceType": "github",
+      "skillPath": "skills/find-skills/SKILL.md",
+      "computedHash": "913b9d37d0d54047dd65222bb8c67b2bf04e3cb87dcad1729068d7a8b2c8c396"
+    },
+    "four-steps": {
+      "source": "getagentseal/founder-playbook",
+      "sourceType": "github",
+      "skillPath": "four-steps/SKILL.md",
+      "computedHash": "c1cf0fee18533ee0e993be300fadcdaa55736de278623d63d501fd96ac9115b8"
+    },
+    "influence": {
+      "source": "getagentseal/founder-playbook",
+      "sourceType": "github",
+      "skillPath": "influence/SKILL.md",
+      "computedHash": "92c8a40b82f54d91ac41a84b072150303faf34d24622ad6c7a8ba389a7536223"
+    },
+    "lead-magnets": {
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github",
+      "skillPath": "skills/lead-magnets/SKILL.md",
+      "computedHash": "268c83c38cc49d3e437042f5d4e3c31b822deb6012b9d5d7a1370ae500058018"
+    },
+    "lean-startup": {
+      "source": "getagentseal/founder-playbook",
+      "sourceType": "github",
+      "skillPath": "lean-startup/SKILL.md",
+      "computedHash": "c5b0ce6cdc26f557f07956fb4a9276ae277f12b5cb569c4cb4d3b009809924ad"
+    },
+    "made-to-stick": {
+      "source": "getagentseal/founder-playbook",
+      "sourceType": "github",
+      "skillPath": "made-to-stick/SKILL.md",
+      "computedHash": "97add85c7a33a137587d80bf51f0b551cb9982156d11fcac8007489a49223cd5"
+    },
+    "marketing-psychology": {
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github",
+      "skillPath": "skills/marketing-psychology/SKILL.md",
+      "computedHash": "50d735eb0f5c36f379ed2200f21aeacc9b9ad85667b5d33ec6111857352a1340"
+    },
+    "mom-test": {
+      "source": "getagentseal/founder-playbook",
+      "sourceType": "github",
+      "skillPath": "mom-test/SKILL.md",
+      "computedHash": "3753c265bd1bc935b3c5af15406c3271d07af604fd814a232e87a504e54253b4"
+    },
+    "monetizing-innovation": {
+      "source": "getagentseal/founder-playbook",
+      "sourceType": "github",
+      "skillPath": "monetizing-innovation/SKILL.md",
+      "computedHash": "e69266563d3db4e2d09edbab2265b85dafaa4dc09431a8558844a66f0d7d6aea"
+    },
+    "obviously-awesome": {
+      "source": "getagentseal/founder-playbook",
+      "sourceType": "github",
+      "skillPath": "obviously-awesome/SKILL.md",
+      "computedHash": "2c441c20d0317b591dddc599b6b3fd2c34db4e40ea5f20d20524d49f0484bdd9"
+    },
+    "pricing": {
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github",
+      "skillPath": "skills/pricing/SKILL.md",
+      "computedHash": "b413a03fe63cb2c09d288f8cee9dbc28c0cfa97faf59516abf219fe746e627ab"
+    },
+    "prospecting": {
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github",
+      "skillPath": "skills/prospecting/SKILL.md",
+      "computedHash": "f7b35b4f30367988b2e71ec30a47c39b3c50a1aac3dfeb5c22e02ad8e86576a9"
+    },
+    "sales-enablement": {
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github",
+      "skillPath": "skills/sales-enablement/SKILL.md",
+      "computedHash": "554e501e3c5926eced49cae2fd3460a61252d8979891e212aad6e39ff999c703"
+    },
+    "social": {
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github",
+      "skillPath": "skills/social/SKILL.md",
+      "computedHash": "906a0529e4ee506c3e2ae81d6dab72d98d2933ec3dac0f332d6b8a2e67acf6a0"
+    },
+    "spin-selling": {
+      "source": "getagentseal/founder-playbook",
+      "sourceType": "github",
+      "skillPath": "spin-selling/SKILL.md",
+      "computedHash": "0c86169c78c405f1e4d2c0e7e084af087c0f70c03fc8b828f62b2bd395dfb1dc"
+    },
+    "storybrand": {
+      "source": "getagentseal/founder-playbook",
+      "sourceType": "github",
+      "skillPath": "storybrand/SKILL.md",
+      "computedHash": "df8e6726fb0e6f6324657820155dd45840fce0b8595b41eab732b089e3d0499e"
+    },
+    "traction": {
+      "source": "getagentseal/founder-playbook",
+      "sourceType": "github",
+      "skillPath": "traction/SKILL.md",
+      "computedHash": "53d54583da1b69a9db0c8e29de62d604316e9930886416c511cb5713c03a67f7"
+    }
+  }
+}
